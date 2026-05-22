@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Modern Portfolio</title>
+
+<!-- GOOGLE FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:linear-gradient(to right,#141e30,#243b55);
+    color:white;
+    padding:20px;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+}
+
+/* SECTION STYLE */
+section{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:25px;
+    padding:30px;
+    margin-bottom:30px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* HERO */
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.profile-box{
+    width:280px;
+    height:280px;
+    overflow:hidden;
+    border-radius:25px;
+    border:3px solid #00d4ff;
+}
+
+.profile-box img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.hero-text h1{
+    font-size:70px;
+    color:#00d4ff;
+}
+
+.hero-text h2{
+    font-size:35px;
+    margin-top:10px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 30px;
+    background:#00d4ff;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+/* ABOUT */
+.about{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.about-text{
+    flex:1;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.about-images{
+    display:flex;
+    gap:15px;
+}
+
+.about-images img{
+    width:160px;
+    height:160px;
+    object-fit:cover;
+    border-radius:20px;
+    border:2px solid white;
+}
+
+/* SUMMARY */
+.summary{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.summary-box{
+    flex:1;
+}
+
+.summary-box h3{
+    color:#00d4ff;
+    margin-bottom:15px;
+}
+
+.summary-box p{
+    line-height:2;
+}
+
+/* PORTFOLIO */
+.portfolio-gallery{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.portfolio-gallery img{
+    width:280px;
+    height:200px;
+    object-fit:cover;
+    border-radius:20px;
+    border:2px solid white;
+    transition:0.3s;
+}
+
+.portfolio-gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* CONTACT */
+.contact{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.contact p{
+    line-height:2;
+    font-size:18px;
+}
+
+.contact-image img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:20px;
+    border:2px solid white;
+}
+
+/* THANK YOU */
+.thankyou{
+    text-align:center;
+}
+
+.thankyou h1{
+    font-size:60px;
+    color:#00d4ff;
+}
+
+.thankyou-images{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:20px;
+    flex-wrap:wrap;
+}
+
+.thankyou-images img{
+    width:140px;
+    height:140px;
+    object-fit:cover;
+    border-radius:20px;
+    border:2px solid white;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-text h1{
+    font-size:45px;
+}
+
+.hero-text h2{
+    font-size:25px;
+}
+
+.about{
+    flex-direction:column;
+}
+
+.contact{
+    flex-direction:column;
+    text-align:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+    <div class="profile-box">
+        <img src="c:\Users\Administrasyon\Downloads\5323daf7-2fc4-4789-a8d3-7e05098eeae8.jpg" alt="Profile Picture">
+    </div>
+
+    <div class="hero-text">
+        <h1>My Portfolio</h1>
+        <h2>MARK JAMES MANLUNAS</h2>
+
+        <a href="#" class="btn">Explore Now</a>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section>
+
+    <h1>ABOUT ME</h1>
+    <br>
+
+    <div class="about">
+
+        <div class="about-text">
+
+            <p>
+                Hello! I am Mark James Manlunas.
+                I am an IT student who loves creating websites,
+                editing designs, coding projects, and learning
+                new technology. I enjoy improving my skills and
+                making creative digital projects.
+            </p>
+
+        </div>
+
+        <div class="about-images">
+
+            <img src="c:\Users\Administrasyon\Downloads\fdeb2e94-9b23-41c2-9c7f-bcebd681b07c.jpg" alt="">
+            <img src="c:\Users\Administrasyon\Downloads\b04827c6-f789-4cce-8805-22c155f7a80f.jpg" alt="">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SUMMARY -->
+<section>
+
+    <h1>SUMMARY OF QUALIFICATION</h1>
+    <br>
+
+    <div class="summary">
+
+        <div class="summary-box">
+
+            <h3>IN TERMS OF IT</h3>
+
+            <p>
+                • Basic HTML & CSS <br>
+                • Basic Java Programming <br>
+                • Computer Troubleshooting <br>
+                • Microsoft Office Skills <br>
+                • Graphic Designing
+            </p>
+
+        </div>
+
+        <div class="summary-box">
+
+            <h3>IN TERMS OF PERSONALITY</h3>
+
+            <p>
+                • Hardworking <br>
+                • Creative <br>
+                • Responsible <br>
+                • Fast Learner <br>
+                • Good Communication
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PORTFOLIO -->
+<section>
+
+    <h1>MY PORTFOLIO</h1>
+
+    <div class="portfolio-gallery">
+
+        <img src="c:\Users\Administrasyon\Downloads\1f5b0368-8c56-4368-99a6-36185a7f22f7.jpg" alt="">
+        <img src="c:\Users\Administrasyon\Downloads\decab5d4-fb6f-486f-80b9-148f8af82bf8.jpg" alt="">
+        <img src="c:\Users\Administrasyon\Downloads\e90f05ee-7480-4210-b764-4de2d2a2f5c4.jpg" alt="">
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section>
+
+    <div class="contact">
+
+        <div>
+
+            <h1>MY CONTACT</h1>
+            <br>
+
+            <p>
+                📧 Email: markjames@gmail.com <br>
+                📱 Phone: 09123456789 <br>
+                🌐 Facebook: Mark James Manlunas
+            </p>
+
+        </div>
+
+        <div class="contact-image">
+
+            <img src="c:\Users\Administrasyon\Downloads\02731f31-be91-4f04-826f-8d6edbbbf70e.jpg" alt="">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- THANK YOU -->
+<section class="thankyou">
+
+    <h1>THANK YOU</h1>
+
+    <div class="thankyou-images">
+
+        <img src="c:\Users\Administrasyon\Downloads\b04827c6-f789-4cce-8805-22c155f7a80f.jpg" alt="">
+        <img src="c:\Users\Administrasyon\Downloads\5323daf7-2fc4-4789-a8d3-7e05098eeae8.jpg" alt="">
+
+    </div>
+
+</section>
+
+</div>
+
+</body>
+</html>
